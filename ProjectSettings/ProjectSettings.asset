@@ -4,7 +4,7 @@
 PlayerSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 28
-  productGUID: 3cf39cfc8abbcb442adab14d79a17439
+  productGUID: 9c5869981f4277f4b87275521fcf9144
   AndroidProfiler: 0
   AndroidFilterTouchesWhenObscured: 0
   AndroidEnableSustainedPerformanceMode: 0
@@ -13,7 +13,7 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: DefaultCompany
-  productName: SnowSurfer_Lab3-Part1
+  productName: Snow Boarder
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
@@ -600,14 +600,14 @@ PlayerSettings:
   editorAssembliesCompatibilityLevel: 1
   m_RenderingPath: 1
   m_MobileRenderingPath: 1
-  metroPackageName: SnowSurfer_Lab3-Part1
+  metroPackageName: Snow Boarder
   metroPackageVersion: 
   metroCertificatePath: 
   metroCertificatePassword: 
   metroCertificateSubject: 
   metroCertificateIssuer: 
   metroCertificateNotAfter: 0000000000000000
-  metroApplicationDescription: SnowSurfer_Lab3-Part1
+  metroApplicationDescription: Snow Boarder
   wsaImages: {}
   metroTileShortName: 
   metroTileShowName: 0
@@ -678,10 +678,10 @@ PlayerSettings:
   captureStartupLogs: {}
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
-  cloudProjectId: 0d379bb4-5ba4-4ef6-a750-358563b2d010
+  cloudProjectId: de201458-460c-4c54-998f-2f9ef93d2dde
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: SnowSurfer_Lab3-Part1
+  projectName: Snow Boarder
   organizationId: dr_meathead225
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0

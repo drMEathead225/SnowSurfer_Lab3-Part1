@@ -66,5 +66,5 @@
     "explorer.fileNesting.patterns": {
         "*.sln": "*.csproj",
     },
-    "dotnet.defaultSolution": "SnowSurfer_Lab3-Part1.sln"
+    "dotnet.defaultSolution": "Snow Boarder.sln"
 }
